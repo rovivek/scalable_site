@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scalable Solutions | Stretcher Scale</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#ECFEFF',
+              100: '#CFFAFE',
+              500: '#06B6D4',
+              600: '#0891B2',
+              900: '#0F172A',
+            }
+          },
+          boxShadow: {
+            'glow': '0 0 50px rgba(34,211,238,0.35)',
+          },
+          backdropBlur: {
+            xs: '2px',
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="font-sans bg-slate-950 text-slate-50 antialiased">
+  <!-- Background effects -->
+  <div class="fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-40 -right-40 h-80 w-80 rounded-full bg-cyan-500/20 blur-3xl"></div>
+    <div class="absolute top-40 -left-20 h-72 w-72 rounded-full bg-sky-500/10 blur-3xl"></div>
+    <div class="absolute bottom-0 inset-x-0 h-40 bg-gradient-to-t from-slate-950 to-transparent"></div>
+  </div>
+
+  <!-- Page wrapper -->
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Nav -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-slate-950/60 border-b border-white/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+        <a href="#top" class="flex items-center gap-2">
+          <img
+            src="scalablogoweb.png"
+            alt="Scalable Solutions logo"
+            class="h-8 w-auto object-contain rounded-md shadow-glow"
+          />
+          <span class="hidden sm:inline text-sm font-semibold tracking-wide text-slate-100">
+            Scalable Solutions
+          </span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-xs font-medium text-slate-200">
+          <a href="#project" class="hover:text-cyan-300 transition">Problem</a>
+          <a href="#tech" class="hover:text-cyan-300 transition">Technology</a>
+          <a href="#impact" class="hover:text-cyan-300 transition">Impact</a>
+          <a href="#team" class="hover:text-cyan-300 transition">Team</a>
+          <a href="#contact" class="hover:text-cyan-300 transition">Contact</a>
+        </nav>
+        <a href="#contact" class="inline-flex items-center rounded-full border border-cyan-400/50 bg-cyan-400/10 px-3 py-1.5 text-xs font-semibold text-cyan-100 shadow-glow hover:bg-cyan-400/20 transition">
+          Talk to us →
+        </a>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main id="top" class="flex-1">
+
+      <!-- Hero -->
+      <section class="relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div class="space-y-6">
+            <span class="inline-flex items-center gap-2 rounded-full bg-slate-900/80 border border-white/5 px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-slate-300">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Stretcher-Integrated Scale • Prototype
+            </span>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-slate-50">
+              Real patient weight, <span class="text-transparent bg-clip-text bg-gradient-to-tr from-cyan-400 to-sky-300">right on the stretcher.</span>
+            </h1>
+            <p class="text-sm sm:text-base text-slate-300 max-w-xl leading-relaxed">
+              In prehospital care, weight-based medications are often dosed off a guess. We’re building a
+              stretcher-mounted scale that measures true patient weight in seconds and turns it into clear,
+              on-board dosing guidance—no extra devices, no added workflow friction.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="#project" class="inline-flex items-center justify-center rounded-full bg-cyan-500 px-4 py-2 text-xs sm:text-sm font-semibold text-slate-950 shadow-glow hover:bg-cyan-400 transition">
+                Why this matters
+              </a>
+              <a href="#tech" class="inline-flex items-center justify-center rounded-full border border-slate-600/80 px-4 py-2 text-xs sm:text-sm font-semibold text-slate-100 hover:border-cyan-400/70 hover:text-cyan-200 transition">
+                See the system
+              </a>
+            </div>
+            <dl class="mt-4 grid grid-cols-3 gap-4 text-xs text-slate-300 max-w-xs">
+              <div>
+                <dt class="text-[11px] uppercase tracking-[0.16em] text-slate-400">Target accuracy</dt>
+                <dd class="text-sm font-semibold text-slate-50">≤ ±5%</dd>
+              </div>
+              <div>
+                <dt class="text-[11px] uppercase tracking-[0.16em] text-slate-400">Stable reading</dt>
+                <dd class="text-sm font-semibold text-slate-50">&lt; 5 s</dd>
+              </div>
+              <div>
+                <dt class="text-[11px] uppercase tracking-[0.16em] text-slate-400">Battery life</dt>
+                <dd class="text-sm font-semibold text-slate-50">12-hr shift</dd>
+              </div>
+            </dl>
+          </div>
+
+                <!-- Hero visual -->
+                <div class="relative">
+                  <div class="absolute -inset-6 bg-gradient-to-tr from-cyan-500/20 via-sky-500/5 to-transparent blur-3xl"></div>
+                  <div class="relative rounded-3xl bg-slate-900/70 border border-white/10 shadow-2xl shadow-cyan-500/10 p-6 sm:p-8 flex items-center justify-center overflow-hidden">
+                    <img
+                      src="scalablogoweb.png"
+                      alt="Scalable Solutions Stretcher Scale logo"
+                      class="max-h-48 w-auto object-contain drop-shadow-lg"
+                    />
+                  </div>
+                </div>
+
+              <div class="grid grid-cols-2 gap-4">
+                <!-- Weight display -->
+                <div class="rounded-2xl bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border border-white/10 p-4 flex flex-col justify-between shadow-glow">
+                  <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+                    <span>Patient weight</span>
+                    <span class="uppercase tracking-[0.16em] text-cyan-300">kg</span>
+                  </div>
+                  <div class="text-4xl sm:text-5xl font-semibold tracking-tight text-cyan-300">
+                    82.3
+                  </div>
+                  <div class="mt-3 flex items-center justify-between text-[11px] text-slate-400">
+                    <span>Tare status</span>
+                    <span class="text-xs font-medium text-emerald-300">Baseline locked</span>
+                  </div>
+                </div>
+
+                <!-- Side stats -->
+                <div class="flex flex-col gap-3">
+                  <div class="rounded-xl bg-slate-900/70 border border-white/10 p-3">
+                    <div class="flex items-center justify-between text-[11px] text-slate-400">
+                      <span>Stretcher load</span>
+                      <span class="text-[10px] uppercase tracking-[0.16em] text-slate-500">Warranty-safe</span>
+                    </div>
+                    <div class="mt-1 flex items-baseline gap-2">
+                      <span class="text-xl font-semibold text-slate-50">41%</span>
+                      <span class="text-[11px] text-slate-400">of rated capacity</span>
+                    </div>
+                    <div class="mt-2 h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                      <div class="h-full w-2/5 bg-gradient-to-r from-emerald-400 via-cyan-400 to-sky-400"></div>
+                    </div>
+                  </div>
+
+                  <div class="rounded-xl bg-slate-900/70 border border-white/10 p-3 flex flex-col gap-1 text-[11px] text-slate-300">
+                    <div class="flex justify-between">
+                      <span>Panels online</span>
+                      <span class="text-emerald-300 font-medium">4 / 4</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span>Sampling rate</span>
+                      <span>100 Hz</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span>Mode</span>
+                      <span class="text-cyan-300">Weight + dose view</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="mt-4 text-[11px] text-slate-400 leading-relaxed">
+                A panelized load-cell platform sitting between mattress and frame—no stretcher
+                modification, wired to a detachable 7&quot; touchscreen that keeps weight and mg/kg
+                dosing in one place.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem / Project -->
+      <section id="project" class="border-t border-white/5 bg-slate-950/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-18">
+          <div class="grid lg:grid-cols-3 gap-10 items-start">
+            <div class="lg:col-span-1 space-y-3">
+              <h2 class="text-xl sm:text-2xl font-semibold tracking-tight text-slate-50">
+                When minutes and milligrams matter.
+              </h2>
+              <p class="text-sm text-slate-300">
+                EMS crews often give weight-based medications without ever seeing a real
+                weight. Visual guesses and length-based tapes are fast—but often off by
+                more than 15%, especially in kids and atypical body types.
+              </p>
+            </div>
+            <div class="lg:col-span-2 grid md:grid-cols-2 gap-6 text-sm text-slate-300">
+              <div class="space-y-2">
+                <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">The gap</h3>
+                <p>
+                  On scene, there’s no standard, stretcher-integrated way to weigh a patient and
+                  instantly see a weight-based dose. Estimation biases toward underdosing to avoid
+                  harm, and every extra look-up step competes with airway, breathing, and scene
+                  safety.
+                </p>
+                <p>
+                  Research and interviews with EMTs, paramedics, flight medics, and ED staff
+                  confirm the same story: dosing errors and weight uncertainty are still common in
+                  prehospital care.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Our response</h3>
+                <p>
+                  We’re developing a stretcher-compatible accessory that quietly measures true
+                  patient weight during normal loading, then surfaces that weight and protocol-based
+                  dose ranges on a single high-visibility screen—no phone app, no manual math, and
+                  no changes to how crews use the stretcher.
+                </p>
+                <p>
+                  The aim is simple: reduce ambiguity in the first minutes of care and make
+                  weight-based decisions safer, faster, and easier to document.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech -->
+      <section id="tech" class="border-t border-white/5 bg-gradient-to-b from-slate-950 via-slate-950/90 to-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-18">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-semibold tracking-tight text-slate-50">
+                Under the hood.
+              </h2>
+              <p class="mt-2 text-sm text-slate-300 max-w-xl">
+                Proven load-cell hardware, a stretcher-safe mechanical design, and a medical UI
+                built for gloved hands and moving rigs.
+              </p>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">
+              Panelized scale • ESP32 • 7&quot; touchscreen
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5 text-sm">
+            <div class="rounded-2xl bg-slate-900/70 border border-white/10 p-4 flex flex-col gap-2 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
+                Sensing platform
+              </h3>
+              <p class="text-slate-200">
+                Panelized stretcher-top scale
+              </p>
+              <p class="text-slate-300 text-xs">
+                Four birch-turned-metal panels each carry four strain-gauge load cells and HX711
+                amplifiers, summing weight across the stretcher frame while preserving manufacturer
+                warranties and keeping added height minimal.
+              </p>
+            </div>
+            <div class="rounded-2xl bg-slate-900/70 border border-white/10 p-4 flex flex-col gap-2 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
+                Compute + UI
+              </h3>
+              <p class="text-slate-200">
+                Dual ESP32 + custom PCB
+              </p>
+              <p class="text-slate-300 text-xs">
+                One ESP32 lives with the panels, fusing and calibrating weight data; another drives
+                the 7&quot; touchscreen using LovyanGFX and a PCA9557 I/O expander. ESP-NOW keeps
+                the link fast, local, and router-free for ambulance use.
+              </p>
+            </div>
+            <div class="rounded-2xl bg-slate-900/70 border border-white/10 p-4 flex flex-col gap-2 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
+                Workflow & safety
+              </h3>
+              <p class="text-slate-200">
+                Tare, dose, and documentation
+              </p>
+              <p class="text-slate-300 text-xs">
+                The UI always shows weight at the top. A single tap tares out stretcher + linens,
+                then weight feeds directly into local drug and equipment tables. Outputs are
+                positioned as decision support—final dosing remains with the clinician.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact -->
+      <section id="impact" class="border-t border-white/5 bg-slate-950/90">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-18">
+          <div class="grid lg:grid-cols-2 gap-10 items-start">
+            <div class="space-y-4">
+              <h2 class="text-xl sm:text-2xl font-semibold tracking-tight text-slate-50">
+                Designed for real EMS volume and risk.
+              </h2>
+              <p class="text-sm text-slate-300">
+                U.S. EMS systems handle tens of millions of activations each year. Weight-based
+                dosing errors—especially in pediatrics—remain a well-documented problem, with a
+                large share tied to poor weight estimates and cognitive overload during calls.
+              </p>
+              <ul class="mt-2 space-y-2 text-sm text-slate-300">
+                <li class="flex gap-2">
+                  <span class="mt-1 h-1.5 w-1.5 rounded-full bg-cyan-400"></span>
+                  <span>Safer weight-based dosing for critical medications across age ranges.</span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="mt-1 h-1.5 w-1.5 rounded-full bg-cyan-400"></span>
+                  <span>Warranty-safe retrofit design that clamps to existing stretchers and
+                    can be removed without tools.</span>
+                </li>
+                <li class="flex gap-2">
+                  <span class="mt-1 h-1.5 w-1.5 rounded-full bg-cyan-400"></span>
+                  <span>A UI tuned from interviews with 100+ stakeholders—fast, readable, and
+                    focused on reducing cognitive load, not adding another gadget to manage.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Timeline -->
+            <div class="rounded-2xl bg-slate-950/80 border border-white/10 p-5 lg:p-6 shadow-xl shadow-cyan-500/10">
+              <h3 class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400 mb-4">
+                Where we are in the build.
+              </h3>
+              <ol class="space-y-3 text-xs text-slate-300">
+                <li class="flex gap-3">
+                  <div class="flex flex-col items-center">
+                    <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+                    <span class="flex-1 w-px bg-slate-700"></span>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-slate-100 text-sm">Discovery & concept selection</p>
+                    <p class="text-slate-400">
+                      Interviews with EMS field providers, flight medics, ED clinicians, and
+                      operations leaders; assessment of OneWeight/OneDose and other
+                      competitors; selection of a panelized stretcher-top scale architecture.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex gap-3">
+                  <div class="flex flex-col items-center">
+                    <span class="h-2.5 w-2.5 rounded-full bg-cyan-400"></span>
+                    <span class="flex-1 w-px bg-slate-700"></span>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-slate-100 text-sm">Prototype & stretcher integration</p>
+                    <p class="text-slate-400">
+                      Iterative mockups from benchtop bathroom-scale rigs to a four-panel
+                      stretcher prototype, including custom brackets, calibration at the CRC, and
+                      a detachable screen housing.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex gap-3">
+                  <div class="flex flex-col items-center">
+                    <span class="h-2.5 w-2.5 rounded-full bg-slate-500"></span>
+                  </div>
+                  <div>
+                    <p class="font-semibold text-slate-100 text-sm">Next: ruggedization & pilots</p>
+                    <p class="text-slate-400">
+                      Transition to metal panels and injection-molded housings, IP-rated sealing,
+                      formal performance testing, and structured pilot deployments with partner
+                      agencies.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team -->
+      <section id="team" class="border-t border-white/5 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-50">
+                Meet the Scalable Solutions team.
+              </h2>
+              <p class="mt-3 text-sm sm:text-base text-slate-300 max-w-xl">
+                A cross-disciplinary group from Georgia Tech’s Woodruff School of Mechanical
+                Engineering and College of Computing, focused on EMS equipment that is both
+                technically rigorous and field-ready.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+            <!-- Joseph -->
+            <div class="group rounded-2xl bg-slate-900/70 border border-white/10 p-5 flex flex-col gap-4 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <div class="flex items-center gap-4">
+                <img
+                  src="joe.jpeg"
+                  alt="Photo of Joseph Durante"
+                  class="h-16 w-16 rounded-full object-cover border border-white/10"
+                />
+                <div>
+                  <p class="text-base font-semibold text-slate-50">Joseph Durante</p>
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">Project Lead</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-300">
+                Coordinates subsystem integration, project schedule, and documentation, keeping
+                mechanical, electrical, and UI workstreams aligned.
+              </p>
+            </div>
+
+            <!-- Aditya -->
+            <div class="group rounded-2xl bg-slate-900/70 border border-white/10 p-5 flex flex-col gap-4 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <div class="flex items-center gap-4">
+                <img
+                  src="aditya.jpeg"
+                  alt="Photo of Aditya Jacob"
+                  class="h-16 w-16 rounded-full object-cover border border-white/10"
+                />
+                <div>
+                  <p class="text-base font-semibold text-slate-50">Aditya Jacob</p>
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">Testing & Experimentation</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-300">
+                Leads experimental setups, calibration, and performance testing to validate that
+                prototypes meet stakeholder specifications.
+              </p>
+            </div>
+
+            <!-- Tyler -->
+            <div class="group rounded-2xl bg-slate-900/70 border border-white/10 p-5 flex flex-col gap-4 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <div class="flex items-center gap-4">
+                <img
+                  src="tyler.jpeg"
+                  alt="Photo of Tyler Larsen"
+                  class="h-16 w-16 rounded-full object-cover border border-white/10"
+                />
+                <div>
+                  <p class="text-base font-semibold text-slate-50">Tyler Larsen</p>
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">Prototyping & Design</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-300">
+                Owns mechanical architecture, CAD, and build iterations—from early plywood
+                mockups to stretcher-integrated panels and housings.
+              </p>
+            </div>
+
+            <!-- William -->
+            <div class="group rounded-2xl bg-slate-900/70 border border-white/10 p-5 flex flex-col gap-4 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <div class="flex items-center gap-4">
+                <img
+                  src="william.jpeg"
+                  alt="Photo of William McCarley"
+                  class="h-16 w-16 rounded-full object-cover border border-white/10"
+                />
+                <div>
+                  <p class="text-base font-semibold text-slate-50">William McCarley</p>
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">Stakeholder & Outreach</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-300">
+                Drives customer discovery with EMS agencies, manages external communication,
+                and validates market assumptions with leadership.
+              </p>
+            </div>
+
+            <!-- Alejandro -->
+            <div class="group rounded-2xl bg-slate-900/70 border border-white/10 p-5 flex flex-col gap-4 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <div class="flex items-center gap-4">
+                <img
+                  src="alejandro.jpeg"
+                  alt="Photo of Alejandro Pintado"
+                  class="h-16 w-16 rounded-full object-cover border border-white/10"
+                />
+                <div>
+                  <p class="text-base font-semibold text-slate-50">Alejandro Pintado</p>
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">Analysis & Compliance</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-300">
+                Leads engineering analysis, regulatory pathway exploration, and alignment with
+                relevant codes and standards for future commercialization.
+              </p>
+            </div>
+
+            <!-- Rohit -->
+            <div class="group rounded-2xl bg-slate-900/70 border border-white/10 p-5 flex flex-col gap-4 hover:border-cyan-400/70 hover:shadow-glow transition">
+              <div class="flex items-center gap-4">
+                <img
+                  src="rohit.png"
+                  alt="Photo of Rohit Vivek"
+                  class="h-16 w-16 rounded-full object-cover border border-white/10"
+                />
+                <div>
+                  <p class="text-base font-semibold text-slate-50">Rohit Vivek</p>
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">Software & Data Systems</p>
+                </div>
+              </div>
+              <p class="text-sm text-slate-300">
+                Designs and implements the embedded software stack, touchscreen UI, and ESP32
+                firmware that ties the scale and medical interface together.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Contact / CTA -->
+      <section id="contact" class="border-t border-white/5 bg-slate-950/95">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-14">
+          <div class="rounded-3xl border border-white/10 bg-gradient-to-r from-slate-950 via-slate-950 to-slate-900 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center gap-6 shadow-2xl shadow-cyan-500/10">
+            <div class="flex-1 space-y-2">
+              <h2 class="text-lg sm:text-xl font-semibold tracking-tight text-slate-50">
+                Interested in pilots, feedback, or collaboration?
+              </h2>
+              <p class="text-sm text-slate-300 max-w-xl">
+                We’re actively iterating on the stretcher-scale prototype and exploring partnerships
+                with EMS agencies, hospitals, and mentors. If this aligns with your work, we’d love
+                to connect.
+              </p>
+            </div>
+            <div class="flex flex-col gap-2 text-sm">
+              <!-- Replace with real email -->
+              <a href="mailto:team@scalablesolutions.example" class="inline-flex items-center justify-center rounded-full bg-cyan-500 px-4 py-2 text-xs sm:text-sm font-semibold text-slate-950 shadow-glow hover:bg-cyan-400 transition">
+                Email the team
+              </a>
+              <span class="text-[11px] text-slate-400">
+                Based at Georgia Tech • CREATE-X Capstone
+              </span>
+            </div>
+          </div>
+
+          <footer class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+            <span>© <span id="year"></span> Scalable Solutions • Georgia Tech</span>
+            <span>Built by students • For crews in the field</span>
+          </footer>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    // Simple current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
